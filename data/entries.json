@@ -1,5 +1,13 @@
 [
   {
+    "repo": "aistudio12/socialmediascraper-skills",
+    "category": "know",
+    "description": "Social media research Skills for comments, creators and competitors; data operations require customer authentication and prepaid API balance (by the author).",
+    "license": "MIT",
+    "verified": "2026-11-29",
+    "last_commit": "2026-11-29"
+  },
+  {
     "repo": "anthropics/skills",
     "category": "ref",
     "description": "Anthropic's public repo of Agent Skills, with example skills and the skill format. A good place to learn how a SKILL.md is built.",
