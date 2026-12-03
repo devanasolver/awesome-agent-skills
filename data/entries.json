@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "category": "mkt",
+    "description": "Free Claude Code plugin that audits websites, checks links, and generates structured data (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-03",
+    "last_commit": "2026-12-03"
   }
 ]
