@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "wuyanxin/cosplay-skills",
+    "category": "coll",
+    "description": "Professional-role skills for cross-functional handoffs and custom role creation, in English and Chinese (by the author); no paid keys needed.",
+    "license": "MIT",
+    "verified": "2026-12-03",
+    "last_commit": "2026-12-02"
   }
 ]
