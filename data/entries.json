@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "shisan12323/giky-api-visual-planner",
+    "category": "design",
+    "description": "20 Gemini CLI workflows for planning product imagery and short videos with Giky API model parameters and price estimates (by the author); catalog lookups are read-only, and separate generation needs approval and prepaid credits.",
+    "license": "NOASSERTION",
+    "verified": "2026-12-04",
+    "last_commit": "2026-12-02"
   }
 ]
