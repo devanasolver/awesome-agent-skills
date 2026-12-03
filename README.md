@@ -58,6 +58,7 @@ Many skills in one repo. Pick what you need. Do not install everything.
 - [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) ![stars](https://img.shields.io/github/stars/Orchestra-Research/AI-Research-SKILLs?style=flat&label=%E2%98%85) - Skills for AI research and engineering work. Says it works with Claude Code, Codex and Gemini agents. _(MIT)_
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ![stars](https://img.shields.io/github/stars/sickn33/agentic-awesome-skills?style=flat&label=%E2%98%85) - Catalog of 2,600+ skills with a CLI and local MCP server to find and pick them. _(MIT)_
 - [wshobson/agents](https://github.com/wshobson/agents) ![stars](https://img.shields.io/github/stars/wshobson/agents?style=flat&label=%E2%98%85) - Plugin marketplace for several agents. Lists Claude Code, Codex, Cursor, OpenCode, GitHub Copilot and Google Antigravity. _(MIT)_
+- [wuyanxin/cosplay-skills](https://github.com/wuyanxin/cosplay-skills) ![stars](https://img.shields.io/github/stars/wuyanxin/cosplay-skills?style=flat&label=%E2%98%85) - Professional-role skills for cross-functional handoffs and custom role creation, in English and Chinese (by the author); no paid keys needed. _(MIT)_
 
 ## Design, diagrams and slides
 
