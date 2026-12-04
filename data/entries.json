@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "AnandGutte/natural-narration",
+    "category": "video",
+    "description": "Revise YouTube voiceover and documentary narration for spoken delivery without paid API keys for editing (by the maintainer).",
+    "license": "CC-BY-4.0",
+    "verified": "2026-12-04",
+    "last_commit": "2026-12-04"
   }
 ]

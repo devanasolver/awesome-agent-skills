@@ -119,6 +119,7 @@ Skills that change how the agent plans, answers or decides.
 
 Skills for making videos.
 
+- [AnandGutte/natural-narration](https://github.com/AnandGutte/natural-narration) ![stars](https://img.shields.io/github/stars/AnandGutte/natural-narration?style=flat&label=%E2%98%85) - Revise YouTube voiceover and documentary narration for spoken delivery without paid API keys for editing (by the maintainer). _(CC-BY-4.0)_
 - [latent-spaces/brag](https://github.com/latent-spaces/brag) ![stars](https://img.shields.io/github/stars/latent-spaces/brag?style=flat&label=%E2%98%85) - Makes a short launch video of your project with one command. _(MIT)_
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ![stars](https://img.shields.io/github/stars/Vincentwei1021/video-shotcraft?style=flat&label=%E2%98%85) - Skill for product videos made with Remotion, with shot recipes and a template. For Claude Code and Codex. _(Apache-2.0)_
 
