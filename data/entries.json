@@ -96,6 +96,14 @@
     "last_commit": "2026-10-15"
   },
   {
+    "repo": "stlin256/article-to-art",
+    "category": "design",
+    "description": "Turns articles into conceptual editorial illustrations with visual metaphors and mixed-media styles (by the author). Finished images require an image-generation tool.",
+    "license": "MIT",
+    "verified": "2026-12-04",
+    "last_commit": "2026-12-04"
+  },
+  {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "category": "design",
     "description": "Design guidance skill for building cleaner UI and UX across platforms.",
