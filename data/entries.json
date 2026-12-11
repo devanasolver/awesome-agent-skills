@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "ecom-crawl/soldfetch-agent-skills",
+    "category": "know",
+    "description": "Researches public eBay sold and active listings for resale pricing through SoldFetch, using an API key with 100 free units (by the maintainer). Not affiliated with eBay.",
+    "license": "MIT",
+    "verified": "2026-12-10",
+    "last_commit": "2026-10-27"
   }
 ]
