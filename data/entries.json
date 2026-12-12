@@ -200,6 +200,14 @@
     "last_commit": "2026-10-17"
   },
   {
+    "repo": "nymphar-ai/lead-scorer-plugin",
+    "category": "mkt",
+    "description": "Agent skills for monitoring posts and comments, scheduling approved LinkedIn content, qualifying leads and tracking sales opportunities through Lead Scorer MCP with OAuth. Some workflows use paid credits (by the author).",
+    "license": "Proprietary",
+    "verified": "2026-12-12",
+    "last_commit": "2026-12-11"
+  },
+  {
     "repo": "phuryn/pm-skills",
     "category": "prod",
     "description": "100+ skills and plugins for product managers, from discovery to launch.",
