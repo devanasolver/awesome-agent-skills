@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "Leogy101/codex-wrapped",
+    "category": "design",
+    "description": "Turns local Codex session logs into an interactive slideshow and share cards without API keys (by the maintainer).",
+    "license": "MIT",
+    "verified": "2026-12-13",
+    "last_commit": "2026-12-13"
   }
 ]
