@@ -256,6 +256,14 @@
     "last_commit": "2026-10-12"
   },
   {
+    "repo": "nazeeh111/X-Factor",
+    "category": "know",
+    "description": "Research framework for coding agents that investigates conjectures, reproductions and unfinished work and leaves checkable evidence (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-16",
+    "last_commit": "2026-12-14"
+  },
+  {
     "repo": "blader/humanizer",
     "category": "write",
     "description": "Skill that removes common signs of AI-written text.",
