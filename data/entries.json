@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "Mary4Beauty/mary4beauty-skills",
+    "category": "know",
+    "description": "Looks up public salon treatments, prices, first-visit information and booking links in a web-capable coding assistant; the skill needs no API key (by the maintainer).",
+    "license": "MIT",
+    "verified": "2026-12-27",
+    "last_commit": "2026-12-16"
   }
 ]
