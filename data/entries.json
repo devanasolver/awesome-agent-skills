@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "lorenzomuto/propagand-ai",
+    "category": "mkt",
+    "description": "Propagand.ai — The 350K Method is a skill for Claude Code and Codex that turns supplied social evidence into original editorial stories and test plans (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-27",
+    "last_commit": "2026-12-27"
   }
 ]
