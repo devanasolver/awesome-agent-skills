@@ -96,6 +96,14 @@
     "last_commit": "2026-10-15"
   },
   {
+    "repo": "orchnesai/orchnes-360",
+    "category": "coll",
+    "description": "26 portable Agent Skills for software development, research, security and business workflows (by the author); model costs depend on the host agent.",
+    "license": "MIT",
+    "verified": "2026-12-29",
+    "last_commit": "2026-12-29"
+  },
+  {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "category": "design",
     "description": "Design guidance skill for building cleaner UI and UX across platforms.",
