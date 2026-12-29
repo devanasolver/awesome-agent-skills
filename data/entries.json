@@ -1,4 +1,12 @@
 [
+    {
+    "repo": "vishal-growth-marketing/Agent-A",
+    "category": "mkt",
+    "description": "13 B2B marketing skills with review roles that log caught mistakes. By the author.",
+    "license": "MIT",
+    "verified": "2026-12-29",
+    "last_commit": "2026-12-29"
+  },
   {
     "repo": "anthropics/skills",
     "category": "ref",
