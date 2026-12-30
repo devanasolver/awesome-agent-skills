@@ -320,6 +320,14 @@
     "last_commit": "2026-10-13"
   },
   {
+    "repo": "42potatohead/shotcache",
+    "category": "video",
+    "description": "Agent skill and CLI for reusing unchanged media assets and rebuilding edited shots in ComfyUI, Blender and FFmpeg pipelines; hosted TTS keys are optional (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-30",
+    "last_commit": "2026-12-30"
+  },
+  {
     "repo": "browser-act/skills",
     "category": "auto",
     "description": "Browser automation CLI for agents, with multiple sessions and hand-off to a human when stuck.",

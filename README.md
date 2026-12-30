@@ -119,6 +119,7 @@ Skills that change how the agent plans, answers or decides.
 
 Skills for making videos.
 
+- [42potatohead/shotcache](https://github.com/42potatohead/shotcache) ![stars](https://img.shields.io/github/stars/42potatohead/shotcache?style=flat&label=%E2%98%85) - Agent skill and CLI for reusing unchanged media assets and rebuilding edited shots in ComfyUI, Blender and FFmpeg pipelines; hosted TTS keys are optional (by the author). _(MIT)_
 - [latent-spaces/brag](https://github.com/latent-spaces/brag) ![stars](https://img.shields.io/github/stars/latent-spaces/brag?style=flat&label=%E2%98%85) - Makes a short launch video of your project with one command. _(MIT)_
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ![stars](https://img.shields.io/github/stars/Vincentwei1021/video-shotcraft?style=flat&label=%E2%98%85) - Skill for product videos made with Remotion, with shot recipes and a template. For Claude Code and Codex. _(Apache-2.0)_
 
