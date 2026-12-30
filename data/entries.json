@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "HatcherLabs/agent-skills",
+    "category": "coll",
+    "description": "Skills for Claude Code and Codex that save task checkpoints, review test failures and check releases with offline Node.js helpers. The helpers need no paid API keys (by the maintainer).",
+    "license": "MIT",
+    "verified": "2026-12-30",
+    "last_commit": "2026-12-30"
   }
 ]
