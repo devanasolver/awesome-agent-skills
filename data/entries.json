@@ -398,5 +398,13 @@
     "license": "MIT",
     "verified": "2026-10-17",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "thejobsapi/skills",
+    "category": "know",
+    "description": "Compare advertised salary ranges and review job alerts with a free US sample. Full searches need an account key (by the maintainer).",
+    "license": "MIT",
+    "verified": "2026-12-30",
+    "last_commit": "2026-12-30"
   }
 ]
